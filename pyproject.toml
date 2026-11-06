@@ -11,6 +11,9 @@ license = {file = "LICENSE"}
 authors = [{name = "Victor Pimenta"}]
 dependencies = []
 
+[project.scripts]
+algoritmos-estudos = "algoritmos_estudos.cli:main"
+
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.9"]
 
